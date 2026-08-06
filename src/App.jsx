@@ -965,7 +965,8 @@ function MediaTabs({ p, t, onZoom }) {
              <>
     <div
   style={{
-    height: 220,
+    width: "100%",
+    aspectRatio: "16 / 9",
     borderRadius: 10,
     overflow: "hidden",
     border: `1px solid ${t.line}`,
