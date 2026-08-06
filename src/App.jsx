@@ -113,18 +113,18 @@ const projects = [
     title: "CAN I EAT",
     subtitle: "맞춤형 식단 관리 웹 서비스",
     overview:
-    "건강정보를 기반으로 적정 칼로리를 계산하고 식단과 영양 상태를 관리할 수 있는 웹 서비스입니다. \n식단 기록, 영양 리포트, 주간 리포트 자동 발송 기능을 제공하여 지속적인 식단 관리를 지원합니다.",
+    "건강 정보를 기반으로 적정 칼로리를 계산하고 식단과 영양 상태를 관리할 수 있는 웹 서비스입니다. \n식단 기록, 영양 리포트, 주간 리포트 자동 발송 기능을 제공하여 지속적인 식단 관리를 지원합니다.",
     type: "팀 프로젝트 / 웹",
     projectTech: [ "Python", "Django", "Firebase", "Chart.js", "Celery"],
     tasks: [
-      "건강정보 기반 적정 칼로리 계산 기능 구현",
+      "건강 정보 기반 적정 칼로리 계산 기능 구현",
       "공공 영양성분 API 연동 및 식단 기록 기능 구현",
       "Chart.js 기반 영양 리포트 시각화 구현",
       "Celery 기반 주간 리포트 메일 자동 발송 구현",
     ],
     processTitle: "구현 과정",
     trouble:
-      "건강정보 기반 적정 칼로리 계산, 공공 API 연동, 영양 리포트 시각화, 주간 메일 발송 기능을 구현하고, 사용자 데이터 흐름이 자연스럽게 이어지도록 기능을 테스트하며 개선했습니다.",
+      "건강 정보 기반 적정 칼로리 계산, 공공 API 연동, 영양 리포트 시각화, 주간 메일 발송 기능을 구현하고, 사용자 데이터 흐름이 자연스럽게 이어지도록 기능을 테스트하며 개선했습니다.",
     learn:
       "기능을 개별적으로 구현하는 것보다 사용자의 이용 흐름을 고려해 연결하는 것이 중요하다는 점을 배웠습니다. \n또한 이메일 자동완성과 비밀번호 찾기 기능을 연계하며 사용자를 고려한 서비스 설계의 중요성을 체감했습니다.",
     img: IMG.canieat,
@@ -189,13 +189,13 @@ const projects = [
     tasks: [
   "Google Maps API와 공공데이터 API를 연동한 빈집 위치·실거래가 지도 시각화 구현",
   "등급·지역 필터 및 관심 빈집 저장 기능 구현",
-  "FAQ 기반 키워드 매칭 자동응답 챗봇 구현",
-  "문의하기 페이지와 챗봇을 연결한 사용자 흐름 구현",
+  "FAQ 기반 키워드 매칭 자동 응답 챗봇 구현",
+  "문의하기 페이지와 챗봇을 연결해 사용자 흐름 구현",
 ],
    processTitle: "구현 과정",
 
 trouble:
-"Google Maps API와 공공데이터 API를 연동하여 빈집 위치와 실거래가를 지도 기반으로 시각화했습니다. \n등급·지역 조건 드롭다운 필터와 관심 빈집 저장 기능을 구현하고, FAQ 기반 자동응답 챗봇과 문의하기 페이지를 연계하여 사용자 흐름을 개선했습니다.",
+"Google Maps API와 공공데이터 API를 연동하여 빈집 위치와 실거래가를 지도 기반으로 시각화했습니다. \n등급·지역 조건 드롭다운 필터와 관심 빈집 저장 기능을 구현하고, FAQ 기반 자동 응답 챗봇과 문의하기 페이지를 연계하여 사용자 흐름을 개선했습니다.",
     learn:
       "지도, 공공데이터, 챗봇 등 여러 기능을 하나의 서비스 흐름으로 연결하면서 기능 구현뿐 아니라 사용자가 자연스럽게 이용할 수 있는 화면 구성과 사용자 경험의 중요성을 배웠습니다.",    
       img: IMG.kkaebi,
@@ -233,8 +233,12 @@ trouble:
     caption: "등급·지역 통합 필터링",
   },
   {
-    src: "/images/project3/P3_코드_지도_API실거래가조회.png",
-    caption: "실거래가 API 조회",
+    src: "/images/project3/P3_지도_동이름마커_코드.png",
+    caption: "지도 마커 지역명 표시",
+  },
+  {
+    src: "/images/project3/P3_지역평균금액출력_코드.png",
+    caption: "지역 평균 실거래가 출력",
   },
   {
     src: "/images/project3/P3_코드_주변편의시설_API조회.png",
@@ -255,7 +259,7 @@ trouble:
     title: "연연(緣緣)",
     subtitle: "연애상담, 사주궁합 웹 서비스",
     overview:
-    "연애 상담과 사주궁합 서비스를 통합 제공하는 웹 서비스입니다.\n OpenAI 기반 AI 상담 분석과 관리자 상담 관리 기능을 제공하여 상담 업무를 효율적으로 지원합니다.",
+    "연애 상담과 사주 궁합 서비스를 통합 제공하는 웹 서비스입니다.\n OpenAI 기반 AI 상담 분석과 관리자 상담 관리 기능을 제공하여 상담 업무를 효율적으로 지원합니다.",
     type: "팀 프로젝트 / 웹",
     projectTech: ["Java", "Spring Boot", "JPA", "PostgreSQL", "OpenAI API" ],
     tasks: [
@@ -280,12 +284,12 @@ trouble:
     caption: "메인 화면",
   },
   {
-    src: "/images/project4/P4_연애상담목록.png",
-    caption: "연애 상담 관리",
+    src: "/images/project4/P4_서버검색결과.png",
+    caption: "서버 검색 결과",
   },
   {
-    src: "/images/project4/P4_서버검색결과.png",
-    caption: "서버 검색 및 페이지네이션",
+    src: "/images/project4/P4_연애상담목록.png",
+    caption: "상담 목록 페이지네이션",
   },
   {
     src: "/images/project4/P4_AI상담분석실행.png",
@@ -323,28 +327,7 @@ trouble:
   },
 ],
   },
-  {
-    no: "05",
-    title: "생필품 재고 알림",
-    subtitle: "생필품 재고 관리 & 소진 알림 앱",
-    type: "개인 프로젝트 / 모바일 앱",
-    personal: true, // 개인 프로젝트 → 폴더 색·뱃지가 그린 계열로 표시됨
-    status: "planned", // 기획 중 뱃지 — 개발 시작하면 이 줄을 지우세요
-    stack: [""], // 예정 스택 — 확정되면 수정
-    tasksLabel: "구현 예정 기능",
-    tasks: [
-      "생필품 등록·수량 관리, 카테고리별 정리",
-      "사용 주기 기반 소진 예상일 자동 계산",
-      "소진 임박·유통기한 푸시 알림",
-      "재구매 이력 관리 및 구매 링크 연결",
-    ],
-    trouble: "", // 진행하며 채우세요 — 비워두면 카드가 표시되지 않아요
-    learn: "",
-    img: null,
-    video: null,
-    screenshots: [],
-    codeShots: [],
-  },
+ 
 ];
 
 /* ————— 스킬 데이터 ————— */
@@ -1568,7 +1551,7 @@ export default function FolderPortfolio() {
           className="side-tabs"
           style={{
             position: "fixed",
-            right: 0,
+            right: 16,
             top: "50%",
             transform: "translateY(-50%)",
             zIndex: 90,
@@ -1597,7 +1580,7 @@ export default function FolderPortfolio() {
                   border: `1px solid ${on ? t.accent : t.line}`,
                   borderRight: "none",
                   borderRadius: "8px 0 0 8px",
-                  padding: "9px 16px 9px 13px",
+                  padding: "11px 18px 11px 15px",
                   cursor: "pointer",
                   transform: on ? "translateX(0)" : "translateX(40px)",
                   transition: "all 0.25s ease",
@@ -1608,8 +1591,8 @@ export default function FolderPortfolio() {
                   if (!on) e.currentTarget.style.transform = "translateX(40px)";
                 }}
               >
-                <span style={{ fontFamily: mono, fontSize: 11.5 }}>{s.no}</span>
-                <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.07em" }}>
+                <span style={{ fontFamily: mono, fontSize: 12.5 }}>{s.no}</span>
+                <span style={{ fontSize: 12.5, fontWeight: 700, letterSpacing: "0.07em" }}>
                   {s.label}
                 </span>
               </button>
@@ -1833,7 +1816,7 @@ export default function FolderPortfolio() {
               꼼꼼한 <Hi t={t}>개발자</Hi>입니다.
             </h2>
             <p style={{ fontSize: 15.5, color: t.ink, margin: 0,lineHeight: 1.8, }}>
-              기능을 구현하는 것보다, 사용자가 서비스를 자연스럽게 이용할 수 있는 흐름을 먼저 고민합니다. </p>
+              기능을 구현하는 것보다 사용자가 서비스를 자연스럽게 이용할 수 있는 흐름을 먼저 고민합니다. </p>
             <p style={{fontSize: 15.4
             ,  color: t.ink, marginTop: 18,   // ← 이 값으로 문단 간격 조절  lineHeight: 1.8
   }}
