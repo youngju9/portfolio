@@ -933,6 +933,9 @@ function MediaTabs({ p, t, onZoom }) {
     { key: "shots", label: "실행 화면", Icon: ImageIcon },
     { key: "code", label: "핵심 코드", Icon: Code2 },
   ];
+  const isMobile = window.matchMedia(
+  "(hover: none) and (pointer: coarse)"
+).matches;
   return (
     <div>
       <div style={{ display: "flex", gap: 4, marginBottom: 10 }}>
@@ -963,24 +966,59 @@ function MediaTabs({ p, t, onZoom }) {
         {tab === "video" &&
           (p.video ? (
              <>
-    <div
-  style={{
-    width: "100%",
-    aspectRatio: "16 / 9",
-    borderRadius: 10,
-    overflow: "hidden",
-    border: `1px solid ${t.line}`,
-    background: "#000",
-  }}
->
-              <iframe
-                src={p.video}
-                title={`${p.title} 시연 영상`}
-                style={{ width: "100%", height: "100%", border: "none" }}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
-            </div>
+    {isMobile ? (
+  <div
+    style={{
+      width: "100%",
+      aspectRatio: "16 / 9",
+      borderRadius: 10,
+      border: `1px solid ${t.line}`,
+      background: "#000",
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+    }}
+  >
+    <a
+      href={p.video.replace("/preview", "/view")}
+      target="_blank"
+      rel="noopener noreferrer"
+      style={{
+        padding: "12px 18px",
+        borderRadius: 8,
+        background: t.accent,
+        color: t.onAccent,
+        textDecoration: "none",
+        fontWeight: 700,
+      }}
+    >
+      시연 영상 보기 (새 창)
+    </a>
+  </div>
+) : (
+  <div
+    style={{
+      width: "100%",
+      aspectRatio: "16 / 9",
+      borderRadius: 10,
+      overflow: "hidden",
+      border: `1px solid ${t.line}`,
+      background: "#000",
+    }}
+  >
+    <iframe
+      src={p.video}
+      title={`${p.title} 시연 영상`}
+      style={{
+        width: "100%",
+        height: "100%",
+        border: "none",
+      }}
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowFullScreen
+    />
+  </div>
+)}
             <div
   aria-hidden="true"
   style={{
