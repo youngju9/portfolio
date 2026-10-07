@@ -55,55 +55,55 @@ const IMG = {
 /* ————— 프로젝트 데이터 ————— */
 const projects = [
   {
-    no: "01",
+    no: "04",
     title: "야구 굿즈 커스텀샵",
     subtitle: "야구 굿즈 커스텀 제작·주문 웹사이트",
     overview:
-    "사용자가 원하는 디자인의 야구 굿즈를 직접 커스터마이징하고 주문할 수 있도록 제작한 웹 서비스입니다.\n다양한 상품을 자신만의 스타일로 제작할 수 있어 개성 있는 굿즈를 쉽고 편리하게 만들 수 있습니다.",
+    "사용자가 원하는 디자인의 야구 굿즈를 커스터마이징하고 주문할 수 있도록 제작한 웹 서비스입니다.\n로그인과 마이페이지를 담당하여 비밀번호 변경, 배송지 관리, 주문 조회·취소 등의 기능을 구현했습니다.",
     type: "팀 프로젝트 / 웹",
     stack: ["HTML/CSS", "JavaScript"],
-    projectTech: ["HTML/CSS", "JavaScript", "Firebase",],
+    projectTech: ["HTML/CSS", "JavaScript",],
     tasks: [
-     "로그인 이메일 자동완성 및 최근 기록 관리",
-     "비밀번호 변경 및 비밀번호 강도 검증 기능 구현",
-     "배송지 관리(CRUD) 기능 구현",
+     "로그인 이메일 자동완성 및 최근 입력 기록 기능 구현",
+     "비밀번호 변경 및 강도 검증 기능 구현",
+     "배송지 등록·수정·삭제 기능 구현",
      "주문내역 조회 및 주문 취소 기능 구현",
 ],
     processTitle: "구현 과정",
     trouble:
-      "로그인, 마이페이지, 배송지 관리 기능을 구현하고, 사용자 입력부터 데이터 저장까지의 흐름을 점검하며 기능을 개선했습니다.",
+      "사용자 입력에 따라 데이터가 변경되는 마이페이지 \n기능을 구현했습니다.\n입력값 검증과 데이터 저장·수정·삭제를 처리하고,\n변경 결과가 화면에 반영되는 흐름을 확인했습니다.",
     learn:
-      "기능 하나를 구현하는 것보다 화면과 데이터가 자연스럽게 연결되는 전체 흐름을 고려하는 개발 습관을 익혔습니다.",
+      "로그인과 마이페이지 기능을 구현하며 사용자 입력을 검증하고 데이터를 저장·수정·삭제하는 과정을 경험\n했습니다.\n이를 통해 화면의 동작이 실제 데이터 변경으로 이어지는 기본적인 웹 서비스 처리 방식을 익혔습니다.",
     img: IMG.baseball,
     video: "https://drive.google.com/file/d/1mSRofcFRg6Pm2elrqeqYl5fiv3y4ySMh/preview",
     screenshots: [{
     src: "/images/project1/P1_메인화면.png",
-    caption: "메인 화면",
+    caption: "서비스 메인 화면",
   },
   {
     src: "/images/project1/P1_비밀번호변경.png",
-    caption: "비밀번호 변경 및 유효성 검사",
+    caption: "비밀번호 변경 및 강도 검증",
   },
   {
     src: "/images/project1/P1_배송지관리.png",
-    caption: "배송지 관리(CRUD)",
+    caption: "배송지 등록·수정·삭제",
   },],
     codeShots: [
   {
     src: "/images/project1/P1_코드_비밀번호검증.png",
-    caption: "비밀번호 입력값 검증",
+    caption: "비밀번호 변경을 위한 입력값 검증",
   },
   {
     src: "/images/project1/P1_코드_비밀번호변경.png",
-    caption: "비밀번호 변경 및 세션 갱신",
+    caption: "비밀번호 변경 및 재로그인 처리",
   },
   {
     src: "/images/project1/P1_코드_배송지추가수정.png",
-    caption: "배송지 추가 및 수정",
+    caption: "배송지 등록 및 수정 처리",
   },
   {
     src: "/images/project1/P1_코드_기본배송지삭제.png",
-    caption: "기본 배송지 설정 및 삭제",
+    caption: "기본 배송지 설정 및 삭제 처리",
   },
 ],
   },
@@ -113,68 +113,68 @@ const projects = [
     title: "CAN I EAT",
     subtitle: "맞춤형 식단 관리 웹 서비스",
     overview:
-    "건강 정보를 기반으로 적정 칼로리를 계산하고 식단과 영양 상태를 관리할 수 있는 웹 서비스입니다. \n식단 기록, 영양 리포트, 주간 리포트 자동 발송 기능을 제공하여 지속적인 식단 관리를 지원합니다.",
+    "건강 정보를 기반으로 적정 칼로리를 계산하고 식단과 영양 상태를 관리하는 웹 서비스입니다.\nPython · Django 기반으로 식단 데이터를 처리하고, 영양 리포트와 주간 리포트 자동 메일 발송 기능을 구현했습니다.",
     type: "팀 프로젝트 / 웹",
-    projectTech: [ "Python", "Django", "Firebase", "Chart.js", "Celery"],
+    projectTech: ["Python", "Django", "Firebase", "Celery", "Chart.js"],
     tasks: [
       "건강 정보 기반 적정 칼로리 계산 기능 구현",
       "공공 영양성분 API 연동 및 식단 기록 기능 구현",
-      "Chart.js 기반 영양 리포트 시각화 구현",
       "Celery 기반 주간 리포트 메일 자동 발송 구현",
-    ],
+      "Chart.js 기반 영양 리포트 시각화 구현",
+      ],
     processTitle: "구현 과정",
     trouble:
-      "건강 정보 기반 적정 칼로리 계산, 공공 API 연동, 영양 리포트 시각화, 주간 메일 발송 기능을 구현하고, 사용자 데이터 흐름이 자연스럽게 이어지도록 기능을 테스트하며 개선했습니다.",
+      "영양 리포트를 확인하려면 사용자가 직접 웹 서비스에 접속해야 하는 불편함이 있다고 판단했습니다.\n이를 개선하기 위해 주간 식단 데이터를 리포트로 구성하고, Celery를 활용해 주기적으로 이메일로 자동 발송하는 기능을 구현했습니다.",
     learn:
-      "기능을 개별적으로 구현하는 것보다 사용자의 이용 흐름을 고려해 연결하는 것이 중요하다는 점을 배웠습니다. \n또한 이메일 자동완성과 비밀번호 찾기 기능을 연계하며 사용자를 고려한 서비스 설계의 중요성을 체감했습니다.",
+      "사용자 정보를 기반으로 계산된 데이터가 식단 기록과 영양 리포트로 이어지는 서비스 흐름을 구현하며, 기능 간 데이터 연결의 중요성을 배웠습니다.\n또한 Celery를 활용한 주기적 작업을 구현하며 사용자의 직접적인 요청 없이 실행되는 백그라운드 작업과 자동화 처리 방식을 경험했습니다.",
     img: IMG.canieat,
     video: "https://drive.google.com/file/d/1PJrey-oiKN-zYjm0IpjBkJbgYHuuR3JK/preview",
     screenshots: [
   {
     src: "/images/project2/P2_메인화면.png",
-    caption: "메인 화면",
+    caption: "서비스 메인 화면",
   },
   {
     src: "/images/project2/P2_식단캘린더.png",
-    caption: "식단 캘린더",
+    caption: "날짜별 식단 기록 캘린더",
   },
   {
     src: "/images/project2/P2_API검색결과.png",
-    caption: "API 검색 결과",
+    caption: "공공 영양성분 API 기반 음식 검색 결과",
   },
   {
     src: "/images/project2/P2_영양리포트_칼로리추이.png",
-    caption: "칼로리 추이",
+    caption: "식단 기록 기반 칼로리 추이 리포트",
   },
   {
     src: "/images/project2/P2_영양리포트_영양소비율.png",
-    caption: "영양소 비율",
+    caption: "영양소 섭취 비율 리포트",
   },
   {
     src: "/images/project2/P2_주간리포트_메일.png",
-    caption: "주간 리포트 메일",
+    caption: "주간 영양 리포트 자동 발송 메일",
   },
 ],
     codeShots: [
   {
     src: "/images/project2/P2_공공데이터API_음식검색.png",
-    caption: "공공데이터 API 음식 검색",
+    caption: "공공 영양정보 API 연동 및 음식 검색",
   },
   {
     src: "/images/project2/P2_식단DB저장_Firebase연동.png",
-    caption: "식단 DB 저장 및 Firebase 연동",
+    caption: "식단 데이터 저장 및 Firebase 연동",
   },
   {
     src: "/images/project2/P2_ChartJS_영양리포트.png",
-    caption: "Chart.js 영양 리포트",
+    caption: "Chart.js 기반 주간 칼로리 추이 시각화",
   },
   {
     src: "/images/project2/P2_Celery_주간데이터집계.png",
-    caption: "Celery 주간 데이터 집계",
+    caption: "Celery 기반 주간 식단 데이터 집계",
   },
   {
     src: "/images/project2/P2_Celery_자동메일발송.png",
-    caption: "Celery 자동 메일 발송",
+    caption: "주간 영양 리포트 이메일 자동 발송",
   },
 ],
   },
@@ -183,66 +183,66 @@ const projects = [
     title: "깨비터",
     subtitle: "충청북도 빈집 활용 모바일 앱",
     overview:
-    "충청북도 빈집 공공데이터와 AI 리모델링을 결합하여 빈집의 활용 가능성을 직관적으로 확인할 수 있는 모바일 서비스입니다.\n지도 기반 빈집 탐색, 실거래가 정보, AI 리모델링 이미지 생성을 통해 빈집 활용 의사결정을 지원합니다.",
+    "충청북도 빈집 공공데이터와 실거래가 정보를 활용해 빈집의 위치와 정보를 탐색할 수 있는 모바일 서비스입니다.\nReact Native 기반으로 지도 탐색과 관심·문의 기능을 구현하고, AI 리모델링 기능을 포함해 빈집 활용 가능성을 확인할 수\n 있도록 구성했습니다.",
     type: "팀 프로젝트 / 모바일 앱",
-    projectTech: ["React Native", "JavaScript", "Supabase", "Google Maps API", "OpenAI API",],
+    projectTech: ["React Native", "JavaScript", "Supabase", "Google Maps API", "Google Places API",],
     tasks: [
-  "Google Maps API와 공공데이터 API를 연동한 빈집 위치·실거래가 지도 시각화 구현",
+  "공공데이터 기반 빈집·실거래가 지도 탐색 기능 구현",
   "등급·지역 필터 및 관심 빈집 저장 기능 구현",
-  "FAQ 기반 키워드 매칭 자동 응답 챗봇 구현",
-  "문의하기 페이지와 챗봇을 연결해 사용자 흐름 구현",
+  "FAQ 기반 키워드 매칭 자동 응답 기능 구현",
+  "문의하기 페이지와 FAQ 자동 응답 기능 연계",
 ],
-   processTitle: "구현 과정",
+   processTitle: "문제 해결 과정",
 
 trouble:
-"Google Maps API와 공공데이터 API를 연동하여 빈집 위치와 실거래가를 지도 기반으로 시각화했습니다. \n등급·지역 조건 드롭다운 필터와 관심 빈집 저장 기능을 구현하고, FAQ 기반 자동 응답 챗봇과 문의하기 페이지를 연계하여 사용자 흐름을 개선했습니다.",
+"지도 기능 구현 중 마커는 표시되지만 지도가 출력되지 않는 문제가 발생했습니다.\nAPI와 앱 설정을 점검한 뒤 개발 일정을 고려해 Google Maps로 전환했고, 이후 동일 문제가 발생했을 때 Cloud Console 설정을 재점검해 결제 계정 미연결을 확인해 해결했습니다.",
     learn:
-      "지도, 공공데이터, 챗봇 등 여러 기능을 하나의 서비스 흐름으로 연결하면서 기능 구현뿐 아니라 사용자가 자연스럽게 이용할 수 있는 화면 구성과 사용자 경험의 중요성을 배웠습니다.",    
+      "외부 API 연동에서는 코드뿐 아니라 API 활성화, 인증 정보, 프로젝트 설정 등 외부 환경까지 함께 점검해야 한다는 점을 배웠습니다.\n또한 문제 해결에 소요되는 시간과 개발 일정을 함께 고려해 대안을 선택하고 적용하는 과정의 중요성을 경험했습니다.",    
       img: IMG.kkaebi,
     video: "https://drive.google.com/file/d/1DFs058lue1PXzspEVJ7jhD1h7Crbltj_/preview",
     // 캡처 추가 방법: { src: 이미지경로, caption: "한 줄 설명" } 객체를 배열에 넣으세요
     screenshots: [
   {
     src: "/images/project3/P3_메인화면.png",
-    caption: "메인 화면",
+    caption: "서비스 메인 화면",
   },
   {
     src: "/images/project3/P3_지도_매물조회.png",
-    caption: "지도 기반 빈집 조회",
+    caption: "지도 기반 빈집 위치 탐색",
   },
   {
     src: "/images/project3/P3_빈집상세.png",
-    caption: "빈집 상세 정보",
+    caption: "빈집 상세 정보 및 실거래가 조회",
   },
   {
     src: "/images/project3/P3_주변편의시설.png",
-    caption: "주변 편의시설 조회",
+    caption: "빈집 주변 편의시설 조회",
   },
   {
     src: "/images/project3/P3_FAQ자동응답.png",
-    caption: "FAQ 자동응답",
+    caption: "FAQ 기반 키워드 자동 응답",
   },
   {
     src: "/images/project3/P3_문의하기.png",
-    caption: "문의하기",
+    caption: "FAQ 연계 추가 문의 접수",
   },
 ],
     codeShots: [
   {
     src: "/images/project3/P3_코드_등급지역_통합필터링.png",
-    caption: "등급·지역 통합 필터링",
+    caption: "검색어·등급·지역 조건 통합 필터링",
   },
   {
     src: "/images/project3/P3_지도_동이름마커_코드.png",
-    caption: "지도 마커 지역명 표시",
+    caption: "빈집 위치 기반 지도 마커 표시",
   },
   {
     src: "/images/project3/P3_지역평균금액출력_코드.png",
-    caption: "지역 평균 실거래가 출력",
+    caption: "지역 평균 실거래가 및 평당 시세 출력",
   },
   {
     src: "/images/project3/P3_코드_주변편의시설_API조회.png",
-    caption: "주변 편의시설 API 조회",
+    caption: "Google Places API 기반 주변 편의시설 조회",
   },
   {
     src: "/images/project3/P3_코드_관심등록_저장삭제.png",
@@ -250,84 +250,89 @@ trouble:
   },
   {
     src: "/images/project3/P3_코드_FAQ_대화흐름.png",
-    caption: "FAQ 자동응답 처리",
+    caption: "FAQ 선택에 따른 자동 응답 및 문의 연계",
   },
 ],
   },
   {
-    no: "04",
+    no: "01",
     title: "연연(緣緣)",
     subtitle: "연애상담, 사주궁합 웹 서비스",
     overview:
-    "연애 상담과 사주 궁합 서비스를 통합 제공하는 웹 서비스입니다.\n OpenAI 기반 AI 상담 분석과 관리자 상담 관리 기능을 제공하여 상담 업무를 효율적으로 지원합니다.",
+    "연애 상담과 사주 궁합 서비스를 제공하는 웹 서비스입니다.\nJava · Spring Boot 기반으로 서버 검색과 페이지네이션을 구현하고, OpenAI API 응답을 서비스 데이터로 변환하여 관리자 \n상담 분석 기능과 연동했습니다.",
     type: "팀 프로젝트 / 웹",
     projectTech: ["Java", "Spring Boot", "JPA", "PostgreSQL", "OpenAI API" ],
     tasks: [
-  "회원·상담·게시글 통합 서버 검색 구현",
-  "페이지네이션 및 페이지당 조회 개수 기능 개선",
-  "OpenAI API 기반 AI 상담 분석 기능 구현",
-  "AI JSON 응답 DTO 변환 및 관리자 분석 화면 구성",
-  "기능 테스트 및 조회·검색 오류 수정",
+   "회원·상담·게시글 대상 서버 검색 기능 구현",
+   "검색 결과 페이지네이션 및 조회 개수 선택 구현",
+   "OpenAI API 연동 및 상담 분석 프롬프트 구성",
+   "AI 응답 JSON의 DTO 변환 및 관리자 화면 연동",
 ],
-   processTitle: "구현 과정",
+   processTitle: "문제 해결 과정",
 
 trouble:
-"현재 페이지의 데이터에만 적용되던 검색 방식을 전체 데이터 기반 서버 검색으로 개선하고, 검색 결과와 연동되는 페이지네이션을 구현했습니다.\n페이지네이션 컴포넌트를 개선하여 페이지 번호를 10개 단위로 전환하고, 페이지당 조회 개수 기능을 추가해\n 조회 편의성을 높였습니다.\n또한 OpenAI API와 연동하여 상담 내용을 분석하고, JSON 응답을 DTO로 변환해 관리자에게 AI 분석 결과를 제공했습니다.",
+"기존에는 현재 페이지의 데이터만 검색되어 전체 결과를 확인하기 어려웠습니다.\n검색 조건을 서버 조회에 적용하고, 검색 결과에 맞춰 페이지네이션이 동작하도록 개선했습니다.\n페이지당 조회 개수 선택 기능도 추가해 탐색 편의성을 높였습니다.",
     learn:
-      "화면에 보이는 기능만 수정하는 것이 아니라 검색 조건,\n서버 조회, 페이지네이션이 하나의 흐름으로 연결되어야 한다는 점을 배웠습니다. \n또한 AI 기능은 단순히 API를 호출하는 것이 아니라 프롬프트 설계, 응답 구조 정의, DTO 변환, 화면 출력까지 함께 고려해야 안정적으로 구현할 수 있음을 배웠습니다.",    
+      "검색 조건부터 서버 조회, 페이지네이션까지 하나의 데이터 흐름으로 연결해 처리하는 과정을 경험했습니다.\n또한 OpenAI API 연동을 통해 프롬프트 설계, 응답 구조 정의, JSON 응답의 DTO 변환과 화면 연동까지 이어지는 전체 처리 흐름을 이해할 수 있었습니다.",    
       
     video: "https://drive.google.com/file/d/12eGWRf-w4Gi7wQzf9ybh2p4ZjnR9PgHh/preview",
     // 캡처 추가 방법: { src: 이미지경로, caption: "한 줄 설명" } 객체를 배열에 넣으세요
     screenshots: [
   {
     src: "/images/project4/P4_메인화면.png",
-    caption: "메인 화면",
+    caption: "서비스 메인 화면",
   },
   {
     src: "/images/project4/P4_서버검색결과.png",
-    caption: "서버 검색 결과",
+    caption: "검색 조건을 적용한 서버 검색 결과",
   },
   {
     src: "/images/project4/P4_연애상담목록.png",
-    caption: "상담 목록 페이지네이션",
+    caption: "상담 목록 검색 결과 페이지네이션",
   },
   {
     src: "/images/project4/P4_AI상담분석실행.png",
-    caption: "AI 상담 분석 실행",
+    caption: "OpenAI API 기반 상담 분석 실행",
   },
   {
     src: "/images/project4/P4_AI상담분석결과.png",
-    caption: "AI 상담 분석 결과",
+    caption: "AI 상담 분석 결과 출력",
   },
 ],
     codeShots: [
   {
     src: "/images/project4/P4_회원검색조건_1_코드.PNG",
-    caption: "동적 회원 검색 조건 구성",
+    caption: "회원 검색을 위한 동적 검색 조건 구성",
   },
   {
     src: "/images/project4/P4_회원검색조건_2_코드.PNG",
-    caption: "검색 조건 적용 및 페이지 조회",
+    caption: "검색 조건 적용 및 페이지 단위 조회",
   },
   {
     src: "/images/project4/P4_공통페이지네이션_코드.PNG",
-    caption: "공통 페이지네이션 구현",
+    caption: "페이지 그룹·조회 개수 선택 공통 페이지네이션",
   },
   {
     src: "/images/project4/P4_AI프롬프트설계_코드.PNG",
-    caption: "AI 상담 분석 프롬프트 설계",
+    caption: "AI 상담 분석을 위한 프롬프트 구성",
   },
   {
     src: "/images/project4/P4_OpenAI_API호출_코드.PNG",
-    caption: "OpenAI API 호출",
+    caption: "OpenAI API 요청 구성 및 호출",
   },
   {
     src: "/images/project4/P4_AI응답DTO변환_코드.PNG",
-    caption: "AI 응답 DTO 변환",
+    caption: "AI 응답 JSON의 DTO 변환",
   },
 ],
   },
  
+];
+const orderedProjects = [
+  projects[3], // 연연
+  projects[1], // CAN I EAT
+  projects[2], // 깨비터
+  projects[0], // 야구 굿즈 커스텀샵
 ];
 
 /* ————— 스킬 데이터 ————— */
@@ -358,6 +363,8 @@ const eduList = [
     name: "자바와 생성형 AI를 활용한 차세대 CRM 플랫폼 개발",
     org: "하이미디어 성남캠퍼스\n2026.02 – 2026.08",
   },
+
+  
   {
     name: "2026년 충청북도 공공데이터·AI 활용 창업경진대회",
     award: "최우수상",
@@ -998,7 +1005,7 @@ function MediaTabs({ p, t, onZoom }) {
   <div
     style={{
       width: "100%",
-      aspectRatio: "16 / 9",
+      height: 220,
       borderRadius: 10,
       overflow: "hidden",
       border: `1px solid ${t.line}`,
@@ -1237,7 +1244,7 @@ function ProjectDetail({ p, t, onClose }) {
               <p style={{ display: "flex", alignItems: "center", gap: 7, fontSize: 15, fontWeight: 700, margin: "0 0 10px" }}>
                 <CheckCircle2 size={16} color={t.accent} /> {p.processTitle || "구현 과정"}
               </p>
-              <p style={{ fontSize: 13.5,lineHeight: 1.75, color: t.ink, margin: 0,whiteSpace: "pre-line", overflowWrap: "break-word",}}>{p.trouble}</p>
+              <p style={{ fontSize: 13.5,lineHeight: 1.75, color: t.ink, margin: 0,whiteSpace: "pre-line", }}>{p.trouble}</p>
             </div>
           )}
         </div>
@@ -1702,9 +1709,10 @@ export default function FolderPortfolio() {
               letterSpacing: "-0.01em",
             }}
           >
-            <Hi t={t}>사용자 흐름을</Hi> 설계하고,
+            기능을 구현하고,
             <br />
-            꼼꼼함으로 완성하는 <Hi t={t}>개발자</Hi>
+            <Hi t={t}>문제를 해결하는</Hi>{" "}
+            <Hi t={t}>백엔드 개발자</Hi>
           </h1>
           <div
             style={{
@@ -1841,25 +1849,25 @@ export default function FolderPortfolio() {
             <h2
               style={{
                 fontFamily: serif,
-                fontSize: "clamp(24px, 4vw, 32px)",
+                fontSize: "clamp(24px, 4vw, 30px)",
                 fontWeight: 700,
                 lineHeight: 1.5,
                 margin: "0 0 20px",
               }}
             >
               <span style={{ whiteSpace: "nowrap" }}>
-              쓰는 사람의 <Hi t={t}>흐름</Hi>을 먼저 묻는, 
+              기능의 <Hi t={t}>동작 원리</Hi>를 이해하고, 
               </span>
               <br />
-              꼼꼼한 <Hi t={t}>개발자</Hi>입니다.
+              끝까지 구현하는 <Hi t={t}>백엔드 개발자</Hi>입니다.
             </h2>
             <p style={{ fontSize: 15.5, color: t.ink, margin: 0,lineHeight: 1.8, }}>
-              기능을 구현하는 것보다 사용자가 서비스를 자연스럽게 이용할 수 있는 흐름을 먼저 고민합니다. </p>
+              Java와 Spring Boot를 중심으로 서버 기능을 구현하며,<br /> 검색·페이지네이션·외부 API 연동을 경험했습니다. </p>
             <p style={{fontSize: 15.4
             ,  color: t.ink, marginTop: 18,   // ← 이 값으로 문단 간격 조절  lineHeight: 1.8
   }}
 >  
-              작은 기능 하나도 전체 흐름 속에서 자연스럽게 연결될 수 있도록 <br></br>설계하고, 세부적인 부분까지 끝까지 점검하며 완성도를 높이는 것을 중요하게 생각합니다.
+              데이터가 처리되고 화면에 전달되는 과정을 이해하고, <br />문제의 원인을 찾아 해결하는 개발을 중요하게 생각합니다.
             </p>
            
           </div>
@@ -1878,22 +1886,125 @@ export default function FolderPortfolio() {
             padding: "clamp(28px, 5vw, 52px)",
           }}
         >
-          <div style={{ display: "grid", gridTemplateColumns: "0.95fr 1.05fr", gap: 40 }}>
-            <div style={{ background: t.band2, borderRadius: 10, padding: "26px 26px",width: "100%",alignSelf: "start" }}>
-              <p style={{ fontFamily: serif, fontSize: 30, fontWeight: 700, margin: 0 }}>SKILLS</p>
-              <p style={{ fontSize: 13.5, color: t.soft, margin: "2px 0 22px" }}>보유 기술</p>
-              {skillGroups.map((g) => (
-                <div key={g.cat} style={{ marginBottom: 16 }}>
-                  <p style={{ fontSize: 13.5, fontWeight: 700, color: t.accent, margin: "0 0 3px" }}>{g.cat}</p>
-                  <p style={{ fontSize: 13, color: t.soft, margin: 0 }}>{g.items}</p>
-                </div>
-              ))}
+          <div>
+            <div style={{ background: t.bg, border: `1px solid ${t.line}`,borderRadius: 10, padding: "26px 26px",width: "100%",alignSelf: "start", }}>
+              <div
+  style={{
+    display: "flex",
+    alignItems: "baseline",
+    gap: 12,
+    marginBottom: 24,
+  }}
+>
+  <p
+    style={{
+      fontFamily: serif,
+      fontSize: 26,
+      fontWeight: 700,
+      margin: 0,
+    }}
+  >
+    SKILLS
+  </p>
+
+  <p
+    style={{
+      fontSize: 13.5,
+      color: t.soft,
+      margin: 0,
+    }}
+  >
+    보유 기술
+  </p>
+</div>
+              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px 24px", padding: "0",marginTop: -6,}}>
+            <div
+  style={{
+    background: t.card,
+    border: `1px solid ${t.line}`,
+    borderRadius: 10,
+    padding: "20px 22px",
+  }}
+>
+    <p style={{ fontSize: 13.5, fontWeight: 700, color: t.accent }}>
+      BACKEND
+    </p>
+    <p style={{ margin: "0 0 6px", fontWeight: 600 }}>
+  Java · Spring Boot
+</p>
+<p style={{ margin: "0 0 6px" }}>
+  Python · Django
+</p>
+<p style={{ margin: 0, fontSize: 13, color: t.soft }}>
+  REST API · 서버 기능 구현 · 외부 API 연동
+</p>
+  </div>
+
+  <div
+  style={{
+    background: t.card,
+    border: `1px solid ${t.line}`,
+    borderRadius: 10,
+    padding: "20px 22px",
+  }}
+>
+  <p style={{ fontSize: 13.5, fontWeight: 700, color: t.accent }}>
+    DATABASE
+  </p>
+  <p style={{ margin: "0 0 6px", fontWeight: 600 }}>
+    PostgreSQL · SQL
+  </p>
+  <p style={{ margin: 0, fontSize: 13, color: t.soft }}>
+    데이터 조회 · 저장 · 검색 기능 구현
+  </p>
+</div>
+
+  <div
+  style={{
+    background: t.card,
+    border: `1px solid ${t.line}`,
+    borderRadius: 10,
+    padding: "20px 22px",
+  }}
+>
+
+  <p style={{ fontSize: 13.5, fontWeight: 700, color: t.accent }}>
+    MOBILE / FRONTEND
+  </p>
+  <p style={{ margin: "0 0 6px", fontWeight: 600 }}>
+    React Native · JavaScript
+  </p>
+  <p style={{ margin: "0 0 6px" }}>
+    HTML · CSS
+  </p>
+  <p style={{ margin: 0, fontSize: 13, color: t.soft }}>
+    모바일 UI 구현 · API 연동 · 사용자 기능 구현
+  </p>
+</div>
+  <div
+  style={{
+    background: t.card,
+    border: `1px solid ${t.line}`,
+    borderRadius: 10,
+    padding: "20px 22px",
+  }}
+>
+  <p style={{ fontSize: 13.5, fontWeight: 700, color: t.accent }}>
+    TOOLS
+  </p>
+  <p style={{ margin: "0 0 6px", fontWeight: 600 }}>
+    
+  </p>
+  <p style={{ margin: "0 0 6px" }}>
+    Supabase · Figma · Notion
+  </p>
+  <p style={{ margin: 0, fontSize: 13, color: t.soft }}>
+    데이터 저장 · 화면 설계 · 프로젝트 기록
+  </p>
+</div>
+</div>
             </div>
-            <div style={{ paddingLeft: 20 }}>
-              {skillBars.map((s) => (
-                <SkillBar key={s.name} s={s} t={t} />
-              ))}
-            </div>
+            
           </div>
 
           {/* 자격증 / 교육 구분 */}
@@ -1935,7 +2046,7 @@ export default function FolderPortfolio() {
               gap: 22,
             }}
           >
-            {projects.map((p, i) => (
+            {orderedProjects.map((p, i) => (
               <ProjectFolder
                 key={p.no}
                 p={p}
@@ -1948,7 +2059,7 @@ export default function FolderPortfolio() {
           </div>
 
           {openProject !== null && (
-            <ProjectDetail p={projects[openProject]} t={t} onClose={() => setOpenProject(null)} />
+            <ProjectDetail p={orderedProjects[openProject]} t={t} onClose={() => setOpenProject(null)} />
           )}
         </div>
       </Section>
@@ -1975,9 +2086,9 @@ export default function FolderPortfolio() {
               margin: "0 0 44px",
             }}
           >
-            <Hi t={t}>흐름을</Hi> 설계하고, <Hi t={t}>기록으로</Hi> 협업하며,
+            원리를 이해하고,<Hi t={t}>문제를 해결하며,</Hi>
             <br />
-            꼼꼼함으로 완성하는 <Hi t={t}>개발자</Hi>입니다.
+            함께 성장하는 <Hi t={t}>백엔드 개발자가</Hi> 되겠습니다.
           </h2>
           <div
             style={{
@@ -1988,9 +2099,9 @@ export default function FolderPortfolio() {
             }}
           >
             {[
-              { en: "USER FLOW", desc: "사용자가 자연스럽게 이용할 수 있도록\n 화면과 기능의 흐름을 설계합니다." },
-              { en: "PROBLEM SOLVING", desc: "문제의 원인을 분석하고,\n가능한 해결 방안을 찾아 끝까지 구현합니다." },
-              { en: "COLLABORATION", desc: "Figma로 기준을 세우고 Notion으로\n기록하며, 문제를 팀과 빠르게 공유합니다." },
+              { en: "BACKEND", desc: "서버와 데이터의 처리 과정을 이해하며\n안정적인 기능을 구현합니다." },
+              { en: "PROBLEM SOLVING", desc: "문제의 원인을 확인하고 대안을 찾아\n끝까지 해결하는 과정을 중요하게 여깁니다." },
+              { en: "COLLABORATION", desc: "구현 과정과 해결 내용을 기록하고 공유하며\n함께 이해할 수 있는 개발을 지향합니다." },
             ].map((v) => (
               <div key={v.en}>
                 <p style={{ fontFamily: serif, fontSize: 18, fontWeight: 700, color: t.accent, margin: "0 0 10px", letterSpacing: "0.03em" }}>
@@ -2007,7 +2118,7 @@ export default function FolderPortfolio() {
 
           <div style={{ borderTop: `1px solid ${t.line}`, paddingTop: 36 }}>
             <p style={{ fontSize: 14.5, color: t.soft, margin: "0 0 20px" }}>
-              더 나은 사용자 경험을 함께 만들어가고 싶습니다.
+              함께 문제를 해결하며 더 나은 서비스를 만들어가고 싶습니다.
             </p>
             <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
               <button
