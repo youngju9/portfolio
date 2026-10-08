@@ -1251,7 +1251,7 @@ function ProjectDetail({ p, t, onClose }) {
 
         {/* 우: 스크린샷(또는 영상) + 배운 점 */}
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
-          <MediaTabs p={p} t={t} onZoom={setZoom} />
+          <MediaTabs key={p.no} p={p} t={t} onZoom={setZoom} />
           {p.learn && (
             <div style={{ background: t.card, border: `1px solid ${t.line}`, borderRadius: 10, padding: "18px 18px",marginTop: 0, }}>
               <p
