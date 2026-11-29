@@ -1,16 +1,32 @@
-# React + Vite
+# Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Java와 Spring Boot를 중심으로 백엔드 개발 역량을 쌓고 있는 개발자의 포트폴리오 웹사이트입니다.
 
-Currently, two official plugins are available:
+## 🔗 Portfolio Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[포트폴리오 바로가기](https://portfolio-youngju1.vercel.app/)
 
-## React Compiler
+## 📌 소개
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+개발 프로젝트, 담당 기능, 문제 해결 과정 및 학습 경험을 정리하기 위해 제작한 개인 포트폴리오입니다.
 
-## Expanding the Oxlint configuration
+## 🛠 기술 스택
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React
+- JavaScript
+- Vite
+- Vercel
+
+## 📂 주요 구성
+
+- 자기소개 및 개발 방향
+- 보유 기술 스택
+- 개발 교육 및 수료 과정
+- 팀 및 개인 프로젝트 경험
+- 프로젝트별 담당 기능 및 문제 해결 과정
+- 자격증 및 수상 경력
+
+## 🔗 Links
+
+- [GitHub](https://github.com/youngju9)
+- [Tech Blog | Velog](https://velog.io/@youngju9/posts)
