@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
 import {
-  Code2 as Github,
   Mail,
   Award,
   GraduationCap,
@@ -19,7 +18,22 @@ import {
   ZoomIn,
   Check,
   ChevronUp,
+  BookOpen,
 } from "lucide-react";
+
+function Github({ size = 16 }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.23 1.84 1.23 1.07 1.83 2.81 1.3 3.49.99.11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.17.76.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.49 5.93.43.37.82 1.1.82 2.22 0 1.6-.02 2.89-.02 3.28 0 .32.22.69.83.57C20.57 21.8 24 17.3 24 12 24 5.37 18.63 0 12 0Z" />
+    </svg>
+  );
+}
 
 /* ————— 테마 팔레트 ————— */
 const THEMES = {
@@ -45,7 +59,8 @@ const serif = "'Noto Serif KR', serif";
 const sans = "'Pretendard', 'Inter', sans-serif";
 
 const EMAIL = "iode2113@naver.com";
-const GITHUB = ""; // TODO: GitHub 만든 후 주소 입력
+const GITHUB = "https://github.com/youngju9";
+const VELOG = "https://velog.io/@youngju9/posts";
 
 /* ————— 이미지 (임베드) ————— */
 const IMG = {
@@ -1622,7 +1637,9 @@ export default function FolderPortfolio() {
                   gap: 8,
                   background: on ? t.accent : t.card,
                   color: on ? t.onAccent : t.soft,
-                  border: `1px solid ${on ? t.accent : t.line}`,
+                  borderTop: `1px solid ${on ? t.accent : t.line}`,
+                  borderBottom: `1px solid ${on ? t.accent : t.line}`,
+                  borderLeft: `1px solid ${on ? t.accent : t.line}`,
                   borderRight: "none",
                   borderRadius: "8px 0 0 8px",
                   padding: "11px 18px 11px 15px",
@@ -1734,9 +1751,36 @@ export default function FolderPortfolio() {
               <Mail size={13} /> {EMAIL}
             </span>
             {GITHUB && (
-  <span style={{ display: "flex", alignItems: "center", gap: 6 }}>
-    <Github size={13} /> {GITHUB}
-  </span>
+  <a
+    href={GITHUB}
+    target="_blank"
+    rel="noopener noreferrer"
+    style={{
+      display: "flex",
+      alignItems: "center",
+      gap: 6,
+      color: "inherit",
+      textDecoration: "none",
+    }}
+  >
+    <Github size={13} /> GitHub
+  </a>
+)}
+{VELOG && (
+  <a
+    href={VELOG}
+    target="_blank"
+    rel="noopener noreferrer"
+    style={{
+      display: "flex",
+      alignItems: "center",
+      gap: 6,
+      color: "inherit",
+      textDecoration: "none",
+    }}
+  >
+    <BookOpen size={13} /> Velog
+  </a>
 )}
             <a
               href="/resume.pdf"
@@ -1930,7 +1974,7 @@ export default function FolderPortfolio() {
       BACKEND
     </p>
     <p style={{ margin: "0 0 6px", fontWeight: 600 }}>
-  Java · Spring Boot
+  Java · Spring Boot · JPA
 </p>
 <p style={{ margin: "0 0 6px" }}>
   Python · Django
@@ -1975,10 +2019,10 @@ export default function FolderPortfolio() {
     React Native · JavaScript
   </p>
   <p style={{ margin: "0 0 6px" }}>
-    HTML · CSS
+    TypeScript · HTML · CSS
   </p>
   <p style={{ margin: 0, fontSize: 13, color: t.soft }}>
-    모바일 UI 구현 · API 연동 · 사용자 기능 구현
+    모바일 UI · API 연동 · 기능 구현
   </p>
 </div>
   <div
@@ -1992,15 +2036,15 @@ export default function FolderPortfolio() {
   <p style={{ fontSize: 13.5, fontWeight: 700, color: t.accent }}>
     TOOLS
   </p>
-  <p style={{ margin: "0 0 6px", fontWeight: 600 }}>
-    
-  </p>
-  <p style={{ margin: "0 0 6px" }}>
-    Supabase · Figma · Notion
-  </p>
-  <p style={{ margin: 0, fontSize: 13, color: t.soft }}>
-    데이터 저장 · 화면 설계 · 프로젝트 기록
-  </p>
+<p style={{ margin: "0 0 6px", fontWeight: 600 }}>
+  Git · GitHub
+</p>
+<p style={{ margin: "0 0 6px" }}>
+  Supabase · Figma · Notion
+</p>
+<p style={{ margin: 0, fontSize: 13, color: t.soft }}>
+  버전 관리 · 코드 리뷰 · 협업 기록
+</p>
 </div>
 </div>
             </div>
@@ -2149,25 +2193,6 @@ export default function FolderPortfolio() {
                   </>
                 )}
               </button>
-             {GITHUB && (
-              <a
-                href={`https://${GITHUB}`}
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  gap: 8,
-                  fontSize: 14,
-                  color: t.ink,
-                  background: "transparent",
-                  border: `1px solid ${t.line}`,
-                  textDecoration: "none",
-                  padding: "11px 24px",
-                  borderRadius: 8,
-                }}
-              >
-                <Github  size={15} /> {GITHUB}
-              </a>
-              )}
             </div>
           </div>
         </div>
