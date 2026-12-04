@@ -70,7 +70,7 @@ const IMG = {
 /* ————— 프로젝트 데이터 ————— */
 const projects = [
   {
-    no: "04",
+    no: "05",
     title: "야구 굿즈 커스텀샵",
     subtitle: "야구 굿즈 커스텀 제작·주문 웹사이트",
     overview:
@@ -124,7 +124,7 @@ const projects = [
   },
   
   {
-    no: "02",
+    no: "03",
     title: "CAN I EAT",
     subtitle: "맞춤형 식단 관리 웹 서비스",
     overview:
@@ -194,7 +194,7 @@ const projects = [
 ],
   },
   {
-    no: "03",
+    no: "04",
     title: "깨비터",
     subtitle: "충청북도 빈집 활용 모바일 앱",
     overview:
@@ -270,7 +270,7 @@ trouble:
 ],
   },
   {
-    no: "01",
+    no: "02",
     title: "연연(緣緣)",
     subtitle: "연애상담, 사주궁합 웹 서비스",
     overview:
@@ -341,9 +341,45 @@ trouble:
   },
 ],
   },
- 
+
+  {
+    no: "01",
+    title: "Todo Collab",
+    subtitle: "GitHub 기반 협업 할 일 관리 서비스",
+    status: "in-progress",
+    personal: false,
+    overview:
+      "Java · Spring Boot 기반의 할 일 관리 서비스입니다.\nGitHub Issue, Branch, Pull Request, Code Review를 활용하여 팀원과 협업하며 기능 개발과 테스트를 진행하고 있습니다.",
+    type: "팀 프로젝트 / 웹",
+    projectTech: [
+      "Java",
+      "Spring Boot",
+      "JPA",
+      "Thymeleaf",
+      "Git",
+      "GitHub",
+      "JUnit",
+      "AssertJ",
+    ],
+    tasks: [
+      "할 일 등록·수정·상세 조회 기능 구현",
+      "반복·일회성 일정 설정 및 입력값 유효성 검증 구현",
+      "일정 유형 변경에 따른 데이터 및 완료 상태 관리",
+      "JUnit·AssertJ 테스트 작성 및 회귀 테스트",
+      "GitHub Issue·PR 기반 작업 관리 및 팀원 코드 리뷰",
+    ],
+    processTitle: "협업 및 문제 해결 과정",
+    trouble:
+      "기능 개발 중 팀원의 Pull Request를 검토해야 하는 상황에서 Git Worktree를 활용하여 기존 작업을 유지하면서 별도의 환경에서 코드 리뷰와 테스트를 진행했습니다. 이후 Git Stash를 활용하여 작업 내용을 보존하고 최신 main 브랜치의 변경 사항을 반영했습니다.",
+    learn:
+      "Issue 단위의 작업 관리부터 브랜치 생성, 코드 리뷰, 테스트, 병합까지 이어지는 협업 과정을 경험하고 있습니다. AI를 활용한 개발 과정에서도 코드의 동작을 이해하고 직접 테스트하며 변경 사항을 검증하는 과정의 중요성을 배웠습니다.",
+    github: "https://github.com/youngju9/todo-collab",
+    screenshots: [],
+    codeShots: [],
+  },
 ];
 const orderedProjects = [
+  projects[4], // Todo Collab
   projects[3], // 연연
   projects[1], // CAN I EAT
   projects[2], // 깨비터
@@ -717,7 +753,7 @@ function ProjectFolder({ p, active, onClick, t }) {
                 borderRadius: 4,
               }}
             >
-              완료
+              {p.status === "in-progress" ? "진행 중" : "완료"}
             </span>
           )}
         </p>
@@ -1158,7 +1194,7 @@ function ProjectDetail({ p, t, onClose }) {
                   borderRadius: 4,
                 }}
               >
-                ✓ 완료
+                {p.status === "in-progress" ? "진행 중" : "✓ 완료"}
               </span>
             )}
           </p>
@@ -1266,7 +1302,42 @@ function ProjectDetail({ p, t, onClose }) {
 
         {/* 우: 스크린샷(또는 영상) + 배운 점 */}
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
-          <MediaTabs key={p.no} p={p} t={t} onZoom={setZoom} />
+          {(p.video || p.screenshots?.length > 0 || p.codeShots?.length > 0) && (
+            <MediaTabs key={p.no} p={p} t={t} onZoom={setZoom} />
+          )}
+          {p.github && (
+            <div
+              style={{
+                background: t.card,
+                border: `1px solid ${t.line}`,
+                borderRadius: 10,
+                padding: "20px 24px",
+              }}
+            >
+              <p
+                style={{
+                  fontSize: 15,
+                  fontWeight: 700,
+                  margin: "0 0 12px",
+                }}
+              >
+                GitHub 저장소
+              </p>
+              <a
+                href={p.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  fontSize: 13.5,
+                  color: t.accent,
+                  textDecoration: "underline",
+                  overflowWrap: "anywhere",
+                }}
+              >
+                {p.github}
+              </a>
+            </div>
+          )}
           {p.learn && (
             <div style={{ background: t.card, border: `1px solid ${t.line}`, borderRadius: 10, padding: "18px 18px",marginTop: 0, }}>
               <p
